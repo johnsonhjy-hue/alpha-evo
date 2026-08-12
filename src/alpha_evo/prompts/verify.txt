@@ -1,0 +1,6 @@
+Judge whether the expression matches the hypothesis and semantic description.
+Hypothesis: {hypothesis}
+Semantic description: {semantic_description}
+Expression: {expression}
+Return JSON with passed (boolean) and reason.
+

@@ -1,0 +1,4 @@
+Analyze this validation trajectory and identify the largest source of weakness:
+{trajectory}
+Return observation, hypothesis_evaluation, decision and improvement_suggestions as JSON.
+

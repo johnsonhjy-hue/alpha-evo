@@ -1,0 +1,6 @@
+Repair the expression without changing its intended semantics.
+Semantic description: {semantic_description}
+Expression: {expression}
+Structured error: {error}
+Return JSON with expression and reason.
+

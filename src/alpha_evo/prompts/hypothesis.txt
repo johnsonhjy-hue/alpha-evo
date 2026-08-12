@@ -1,0 +1,4 @@
+Generate {count} complementary alpha hypotheses using only these available fields: {fields}.
+Diversify signal source, time scale and economic mechanism.
+Return JSON with a hypotheses array. Each item requires hypothesis, observation, justification, domain_knowledge and parametric_spec.
+

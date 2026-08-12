@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+artifacts/
+artifacts-*/
+*.parquet
+build/
+build-check/
+dist/
+*.egg-info/
+*.whl
+.coverage
+htmlcov/

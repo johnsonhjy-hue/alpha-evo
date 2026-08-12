@@ -1,0 +1,36 @@
+project:
+  seed: 42
+  artifact_dir: artifacts-smoke
+data:
+  source: xbx_csv
+  path: "${ALPHA_EVO_DATA_PATH}"
+  file_pattern: "*.csv"
+  encoding: gb18030
+  skip_rows: 1
+  instruments: [sh600000, sh600004, sh600006, sh600007, sh600008, sz000001, sz000002, sz000004, sz000005, sz000006]
+  start_date: "2022-01-01"
+  end_date: "2024-06-30"
+  max_instruments: 10
+  fields:
+    股票代码: instrument
+    交易日期: datetime
+    开盘价: open
+    最高价: high
+    最低价: low
+    收盘价: close
+    成交量: volume
+    成交额: amount
+    总市值: market_cap
+    现金流TTM: cash_flow_ttm
+  required_fields: [open, high, low, close, volume]
+  feature_namespace: market
+  label: {price_field: close, entry_lag: 1, exit_lag: 2}
+  splits:
+    train: ["2022-01-01", "2022-12-31"]
+    valid: ["2023-01-01", "2023-12-31"]
+    test: ["2024-01-01", "2024-12-31"]
+expression: {max_length: 250, max_base_features: 6, epsilon: 1.0e-12}
+evaluation: {complexity_weights: [0.01, 0.05, 0.01], complexity_penalty: 0.01, correlation_threshold: 0.70, min_cross_section: 5}
+evolution: {initial_hypotheses: 3, expressions_per_hypothesis: 2, rounds: 0, pool_max_size: 20, pool_fraction: 0.50, repair_attempts: 3}
+strategy: {top_k: 5, n_drop: 1, buy_cost: 0.0005, sell_cost: 0.0015}
+llm: {backend: mock, model: mock, temperature: 0.0, max_retries: 1, api_key_env: OPENAI_API_KEY}

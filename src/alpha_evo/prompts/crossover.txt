@@ -1,0 +1,5 @@
+Fuse the high-contribution mechanisms of these two trajectories, not merely their strings.
+Left: {left}
+Right: {right}
+Return hypothesis, semantic_description and expression as JSON.
+

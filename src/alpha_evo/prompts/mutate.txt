@@ -1,0 +1,4 @@
+Mutate the weakest decision in this trajectory while preserving its useful mechanism:
+{trajectory}
+Return hypothesis, semantic_description and expression as JSON.
+

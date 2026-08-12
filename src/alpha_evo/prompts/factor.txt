@@ -1,0 +1,5 @@
+Convert this hypothesis into {count} closed-form alpha expressions:
+{hypothesis}
+EXPRESSION_HINT={expression_hint}
+Use $field leaves and only registered operators. Return semantic_description and expressions as JSON.
+
